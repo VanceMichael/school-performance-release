@@ -1,0 +1,26 @@
+[
+  {
+    "name": "screening",
+    "required": [
+      "releaseId",
+      "assetDigest",
+      "use"
+    ],
+    "example": {
+      "releaseId": "release-sample",
+      "assetDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "use": "public"
+    }
+  },
+  {
+    "name": "takedown",
+    "required": [
+      "releaseId",
+      "reason"
+    ],
+    "example": {
+      "releaseId": "release-sample",
+      "reason": "consent_withdrawn"
+    }
+  }
+]

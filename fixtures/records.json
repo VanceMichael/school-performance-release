@@ -1,0 +1,203 @@
+[
+  {
+    "id": "school-a",
+    "kind": "school",
+    "links": [],
+    "name": "合成一校"
+  },
+  {
+    "id": "school-b",
+    "kind": "school",
+    "links": [],
+    "name": "合成二校"
+  },
+  {
+    "id": "student-a",
+    "kind": "student",
+    "links": [
+      "school-a"
+    ],
+    "name": "成员甲"
+  },
+  {
+    "id": "student-b",
+    "kind": "student",
+    "links": [
+      "school-b"
+    ],
+    "name": "成员乙"
+  },
+  {
+    "id": "student-c",
+    "kind": "student",
+    "links": [
+      "school-b"
+    ],
+    "name": "成员丙"
+  },
+  {
+    "id": "program-a",
+    "kind": "program",
+    "links": [
+      "student-a",
+      "student-b"
+    ],
+    "name": "合唱晨光",
+    "revision": 1,
+    "durationSeconds": 360,
+    "equipment": [
+      "piano"
+    ]
+  },
+  {
+    "id": "program-b",
+    "kind": "program",
+    "links": [
+      "student-b"
+    ],
+    "name": "朗诵微风",
+    "revision": 1,
+    "durationSeconds": 240,
+    "equipment": [
+      "mic"
+    ]
+  },
+  {
+    "id": "stage-a",
+    "kind": "stage",
+    "links": [],
+    "equipment": [
+      "piano",
+      "mic"
+    ]
+  },
+  {
+    "id": "slot-a",
+    "kind": "slot",
+    "links": [
+      "stage-a"
+    ],
+    "startsAt": "2026-12-01T02:00:00Z",
+    "until": "2026-12-01T02:30:00Z",
+    "type": "rehearsal"
+  },
+  {
+    "id": "slot-b",
+    "kind": "slot",
+    "links": [
+      "stage-a"
+    ],
+    "startsAt": "2026-12-01T03:00:00Z",
+    "until": "2026-12-01T03:30:00Z",
+    "type": "performance"
+  },
+  {
+    "id": "consent-a",
+    "kind": "consent",
+    "links": [
+      "student-a",
+      "program-a"
+    ],
+    "uses": [
+      "stage",
+      "internal",
+      "public"
+    ],
+    "startsAt": "2026-11-01",
+    "until": "2027-01-01"
+  },
+  {
+    "id": "consent-b",
+    "kind": "consent",
+    "links": [
+      "student-b",
+      "program-a"
+    ],
+    "uses": [
+      "stage",
+      "internal"
+    ],
+    "startsAt": "2026-11-01",
+    "until": "2027-01-01"
+  },
+  {
+    "id": "consent-c",
+    "kind": "consent",
+    "links": [
+      "student-c",
+      "program-a"
+    ],
+    "uses": [
+      "stage",
+      "internal",
+      "public"
+    ],
+    "startsAt": "2026-11-01",
+    "until": "2027-01-01"
+  },
+  {
+    "id": "substitution",
+    "kind": "incoming-cast-change",
+    "links": [
+      "program-a",
+      "student-b",
+      "student-c"
+    ],
+    "revision": 2
+  },
+  {
+    "id": "footage-a",
+    "kind": "footage",
+    "links": [
+      "program-a"
+    ],
+    "path": "files/footage-cues.json",
+    "durationSeconds": 360,
+    "sha256": "4ae6a0cdf5f65371c18a3db753026dda2e22bd50cf587c158c2297108a19dc21"
+  },
+  {
+    "id": "cut-a",
+    "kind": "edit-proposal",
+    "links": [
+      "footage-a"
+    ],
+    "intervals": [
+      [
+        0,
+        60
+      ],
+      [
+        120,
+        180
+      ]
+    ],
+    "uses": [
+      "public"
+    ]
+  },
+  {
+    "id": "cut-b",
+    "kind": "edit-proposal",
+    "links": [
+      "footage-a"
+    ],
+    "intervals": [
+      [
+        0,
+        60
+      ]
+    ],
+    "uses": [
+      "internal"
+    ]
+  },
+  {
+    "id": "revoke-a",
+    "kind": "incoming-consent-withdrawal",
+    "links": [
+      "consent-a"
+    ],
+    "use": "public",
+    "effective": "2026-12-02T00:00:00Z"
+  }
+]

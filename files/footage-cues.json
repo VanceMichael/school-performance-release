@@ -1,0 +1,29 @@
+[
+  {
+    "start": 0,
+    "end": 60,
+    "students": [
+      "student-a",
+      "student-c"
+    ]
+  },
+  {
+    "start": 60,
+    "end": 120,
+    "students": [
+      "student-c"
+    ]
+  },
+  {
+    "start": 120,
+    "end": 180,
+    "students": [
+      "student-a"
+    ]
+  },
+  {
+    "start": 180,
+    "end": 360,
+    "students": []
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "actor-1",
+    "role": "school",
+    "organisation": "school-a",
+    "token": "synthetic-school-performance-release-school"
+  },
+  {
+    "id": "actor-2",
+    "role": "guardian",
+    "organisation": "school-a",
+    "token": "synthetic-school-performance-release-guardian"
+  },
+  {
+    "id": "actor-3",
+    "role": "stage",
+    "organisation": "school-a",
+    "token": "synthetic-school-performance-release-stage"
+  },
+  {
+    "id": "actor-4",
+    "role": "editor",
+    "organisation": "school-a",
+    "token": "synthetic-school-performance-release-editor"
+  }
+]
