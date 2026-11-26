@@ -3,24 +3,49 @@
     "id": "actor-1",
     "role": "school",
     "organisation": "school-a",
-    "token": "synthetic-school-performance-release-school"
+    "token": "synthetic-school-performance-release-school",
+    "subjectId": "school-a"
   },
   {
     "id": "actor-2",
     "role": "guardian",
     "organisation": "school-a",
-    "token": "synthetic-school-performance-release-guardian"
+    "token": "synthetic-school-performance-release-guardian",
+    "subjectId": "student-a"
   },
   {
     "id": "actor-3",
     "role": "stage",
     "organisation": "school-a",
-    "token": "synthetic-school-performance-release-stage"
+    "token": "synthetic-school-performance-release-stage",
+    "subjectId": "stage-a"
   },
   {
     "id": "actor-4",
     "role": "editor",
     "organisation": "school-a",
-    "token": "synthetic-school-performance-release-editor"
+    "token": "synthetic-school-performance-release-editor",
+    "subjectId": "school-a"
+  },
+  {
+    "id": "school-b-agent",
+    "role": "school",
+    "subjectId": "school-b",
+    "organisation": "school-b",
+    "token": "synthetic-q8-school-b-agent"
+  },
+  {
+    "id": "guardian-b",
+    "role": "guardian",
+    "subjectId": "student-b",
+    "organisation": "school-b",
+    "token": "synthetic-q8-guardian-b"
+  },
+  {
+    "id": "guardian-c",
+    "role": "guardian",
+    "subjectId": "student-c",
+    "organisation": "school-b",
+    "token": "synthetic-q8-guardian-c"
   }
 ]
