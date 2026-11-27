@@ -47,5 +47,19 @@
     "subjectId": "student-c",
     "organisation": "school-b",
     "token": "synthetic-q8-guardian-c"
+  },
+  {
+    "id": "actor-5",
+    "role": "coordinator",
+    "subjectId": "organizer",
+    "organisation": "organizer",
+    "token": "synthetic-school-performance-release-coordinator"
+  },
+  {
+    "id": "actor-6",
+    "role": "authorizer",
+    "subjectId": "organizer",
+    "organisation": "organizer",
+    "token": "synthetic-school-performance-release-authorizer"
   }
 ]

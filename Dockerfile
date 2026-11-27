@@ -3,5 +3,7 @@ WORKDIR /app
 COPY package*.json ./
 RUN npm ci --ignore-scripts --no-audit --no-fund
 COPY . .
-EXPOSE 9090
-CMD ["npm", "run", "partners"]
+RUN npm run build
+EXPOSE 8080 9090
+# 默认启动主业务服务；协作方通道可用 npm run partners 单独启动。
+CMD ["npm", "start"]

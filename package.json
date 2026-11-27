@@ -7,8 +7,9 @@
     "node": "22.23.4"
   },
   "scripts": {
-    "test": "node --test support/*.test.mjs",
-    "build": "node --check support/vendor.mjs",
-    "partners": "node support/vendor.mjs"
+    "test": "node --test support/*.test.mjs test/*.test.mjs",
+    "build": "for f in src/*.mjs support/vendor.mjs; do node --check \"$f\"; done",
+    "partners": "node support/vendor.mjs",
+    "start": "node src/main.mjs"
   }
 }
